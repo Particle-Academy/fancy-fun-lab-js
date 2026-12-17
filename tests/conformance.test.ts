@@ -26,7 +26,7 @@ import { runScenario, runStringCase } from "./scenario";
  */
 
 /** Moved deliberately, never automatically. A pin that follows disk asserts nothing. */
-const PINNED_SUITE_VERSION = "0.62.0";
+const PINNED_SUITE_VERSION = "0.64.0";
 
 const SUITES: Record<string, number> = {
   "fun-lab/strings": 21,
